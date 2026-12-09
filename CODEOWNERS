@@ -1,0 +1,45 @@
+# Code Owners
+
+# Global owners
+* @RasimAghayev
+
+# Documentation
+/docs/ @RasimAghayev
+README.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+LICENSE @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+
+# Configuration
+.github/ @RasimAghayev
+.gitignore @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+Makefile @RasimAghayev
+
+# Core template
+templates/ @RasimAghayev
+
+# Stack-specific
+/templates/go-auth/ @RasimAghayev
+/templates/java-auth/ @RasimAghayev
+/templates/python-auth/ @RasimAghayev
+/templates/node-auth/ @RasimAghayev
+/templates/rust-auth/ @RasimAghayev
+
+# Infrastructure
+/kubernetes/ @RasimAghayev
+/docker/ @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+
+# Security - require review from security team
+SECURITY.md @RasimAghayev
+.github/dependabot.yml @RasimAghayev
+/templates/*/src/**/auth/** @RasimAghayev
+/templates/*/src/**/security/** @RasimAghayev
+/templates/*/src/**/crypto/** @RasimAghayev
