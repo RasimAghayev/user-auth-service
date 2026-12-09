@@ -10,6 +10,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
@@ -30,6 +31,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -48,6 +50,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -67,6 +70,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -80,9 +84,9 @@ updates:
       - "RasimAghayev"
     ignore:
       - dependency-name: "org.springframework.security:*"
-        update-type: "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
       - dependency-name: "org.springframework.boot:*"
-        update-type: "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
 
   # Python (for Python auth template)
   - package-ecosystem: "pip"
@@ -92,6 +96,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -111,6 +116,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -131,6 +137,7 @@ updates:
       day: "monday"
       time: "06:00"
       timezone: "UTC"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
