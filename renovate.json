@@ -1,0 +1,39 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "baseBranchPatterns": [
+    "preview"
+  ],
+  "timezone": "UTC",
+  "schedule": [
+    "before 7am on monday"
+  ],
+  "labels": [
+    "dependencies"
+  ],
+  "dependencyDashboard": true,
+  "packageRules": [
+    {
+      "description": "Dependabot owns these ecosystems (one update bot per ecosystem)",
+      "matchManagers": [
+        "cargo",
+        "dockerfile",
+        "github-actions",
+        "gomod",
+        "maven",
+        "maven-wrapper",
+        "npm",
+        "pip_requirements",
+        "pip-compile",
+        "pip_setup",
+        "pipenv",
+        "poetry",
+        "pep621",
+        "setup-cfg"
+      ],
+      "enabled": false
+    }
+  ]
+}
