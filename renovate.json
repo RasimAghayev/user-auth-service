@@ -23,7 +23,6 @@
         "github-actions",
         "gomod",
         "maven",
-        "maven-wrapper",
         "npm",
         "pip_requirements",
         "pip-compile",
